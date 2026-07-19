@@ -1,0 +1,9 @@
+transformers>=4.36.0
+accelerate
+pandas
+openpyxl
+tqdm
+torch
+pymupdf
+statsmodels
+numpy

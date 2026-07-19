@@ -1,0 +1,18 @@
+﻿# Raw data and outputs (PDFs, Excel, results â€” not committed)
+data/
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.egg-info/
+literature/
